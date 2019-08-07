@@ -1,4 +1,4 @@
-[Return to AI World Cup wiki main page](https://github.com/aiwc/test_world/wiki)
+[Return to AI World Cup Wiki Main Page](https://github.com/aiwc/test_world/wiki)
 ***
 
 # AI World Cup Simulation
