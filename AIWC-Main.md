@@ -1,3 +1,6 @@
+[Return to AI World Cup wiki main page](https://github.com/aiwc/test_world/wiki)
+***
+
 # AI World Cup Simulation
 <p align="center"><img src="https://github.com/aiwc/aiwc_manual/blob/master/images/kickoff.png" width="800"></img><br><b>AI World Cup</b></p>
 
