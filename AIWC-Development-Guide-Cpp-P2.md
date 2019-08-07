@@ -183,7 +183,7 @@ The second structure is ‘frame’ structure that contains each game frame’s 
   </tr>
   <tr>
     <td align="center"><b>opt-coordinates</b></td>
-    <td>boost::optional&lt;coordinates&gt;<br>※**coordinates** is a nested structure</td>
+    <td>boost::optional&lt;coordinates&gt;<br>※<b>coordinates</b> is a nested structure</td>
     <td>Current robots and ball states<br>※ Although it says optional, coordinates will always be provided in this competition.<br>※ Details are explained in Table <b>Information Stored in Data Structure ‘coordinates’</b>
     </td>
   </tr>
@@ -332,7 +332,7 @@ From the ∏–shaped team marker, you can determine whether the robot is your r
 
 From the green-colored role marker, you can identify which robot it is. 9-bit Hamming code schema was used to generate the five distinguishable patterns. For example, the binary Hamming code for F2 robot is ‘110110101’. The square role marker is sliced into 9 small squares. From the highest bit to the lowest bit, the bits are assigned to the small squares located on upper row’s left to right, middle row’s left to right, and lower row’s left to right. Each small square is colored green if the corresponding bit is 1 and colored black if the corresponding bit is 0.
 
-**In AI World Cup, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch_cpp](https://github.com/aiwc/examples/blob/master/general_image-fetch_cpp/general_image-fetch.cpp) example to adopt the recombination method.**
+**In AI World Cup, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch.cpp](https://github.com/aiwc/examples/blob/master/general_image-fetch_cpp/general_image-fetch.cpp) example to adopt the recombination method.**
 
 ***
 [Next Page - Section 3 - Development Guide (C++) (3/3)](AIWC-Development-Guide-Cpp-P3)
