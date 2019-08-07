@@ -2,17 +2,71 @@
 ***
 
 ## Section 2 - RULES
-### 5) [Penalty Area](AIWC-Rules-P1) Fouls
+### 5) Fouls
 
-For simplicity, AI Soccer has foul rules only in the penalty area and they limit the number of robots that can be located inside the area at the same time. These rules are to prevent the defending team from totally blocking the goal or the attacking team from pushing the ball to the goal by multiple robots.
+AI Soccer defines three types of fouls. 
 
-**5-1. Penalty Area Foul by Defense**
+These rules are to prevent the defending team from totally blocking the goal or the attacking team from pushing the ball to the goal by multiple robots.
 
-**The team defending the goal near the penalty area (i.e. team on left in left penalty area) can only have three robots inside that penalty area at the same time when the ball is located inside that penalty area.** If four or more robots are in that penalty area, the game will proceed to [a penalty kick](AIWC-Rules-P7#9-penalty-kick). The offense team will get the ball ownership.
+**5-1. [Penalty Area](AIWC-Rules-P1) Foul by Defense**
 
-**5-2. Penalty Area Foul by Offense**
+**The team defending the goal near the penalty area (i.e. team on left in left penalty area) can only have three robots inside that penalty area at the same time when the ball is located inside that penalty area.** If four or more robots are in that penalty area, the game will proceed to [a penalty kick](AIWC-Rules-P7#9-penalty-kick). The offense team will get the ball ownership. This rule is to prevent the defending team from totally blocking the goal.
 
-**The team attacking the goal near the penalty area (i.e. team on right in left penalty area) can only have two robots inside that penalty area at the same time when the ball is located inside that penalty area.** If three or more robots are in that penalty area, the game will proceed to [a goal kick](AIWC-Rules-P8#10-goal-kick). The defense team will get the ball ownership.
+**5-2. [Penalty Area](AIWC-Rules-P1) Foul by Offense**
+
+**The team attacking the goal near the penalty area (i.e. team on right in left penalty area) can only have two robots inside that penalty area at the same time when the ball is located inside that penalty area.** If three or more robots are in that penalty area, the game will proceed to [a goal kick](AIWC-Rules-P8#10-goal-kick). The defense team will get the ball ownership. This rule is to prevent the attacking team from pushing the ball to the goal by multiple robots.
+
+**5-3. [Goal Area](AIWC-Rules-P1) Foul by Offense**
+
+**If a robot stays inside the opponent's goal area for more than 1 second, the robot will be relocated to a designated position listed in table below. Also, the offense team's goalkeeper will be [sent out](AIWC-Rules-P9#12-robot-send-out) from the field for 5 seconds as a penalty.** This rule is to prevent the attacking team from nullifying the opponent goalkeeper by pushing the goalkeeper consistently.
+
+<p align="center"><img src="https://github.com/aiwc/aiwc_manual/blob/master/images/default.png" width="800"></img><br><b>Robot Relocation Positions and Orientations</b></p>
+
+<table>
+  <tr>
+    <td align="center" colspan="5"><b>Robot Relocation Coordinates</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td align="center" colspan="2"><b>Team A<br>Ball Owner</b></td>
+    <td align="center" colspan="2"><b>Team B<br>Not Ball Owner</b></td>
+  </tr>
+  <tr>
+    <td align="center"><b>GK</b></td>
+    <td align="center">(-3.8, 0.0)</td>
+    <td align="center">π/2</td>
+    <td align="center">(3.8, 0.0)</td>
+    <td align="center">-π/2</td>
+  </tr>
+  <tr>
+    <td align="center"><b>D1</b></td>
+    <td align="center">(-2.25, 1.0)</td>
+    <td align="center">0</td>
+    <td align="center">(2.25, -1.0)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>D2</b></td>
+    <td align="center">(-2.25, -1.0)</td>
+    <td align="center">0</td>
+    <td align="center">(2.25, 1.0)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>F1</b></td>
+    <td align="center">(-0.65, 0.3)</td>
+    <td align="center">0</td>
+    <td align="center">(0.65, -0.3)</td>
+    <td align="center">π</td>
+  </tr>
+  <tr>
+    <td align="center"><b>F2</b></td>
+    <td align="center">(-0.65, -0.3)</td>
+    <td align="center">0</td>
+    <td align="center">(0.65, 0.3)</td>
+    <td align="center">π</td>
+  </tr>
+</table>
 
 ### 6) Ball Out
 
