@@ -18,6 +18,7 @@
 - [Goal Kick](AIWC-Rules-P8#10-goal-kick)
 - [Ball Relocation](AIWC-Rules-P9#11-ball-relocation)
 - [Robot Send Out](AIWC-Rules-P9#12-robot-send-out)
+- [Goalkeeper Relocation](AIWC-Rules-P9#13-goalkeeper-relocation)
 ### [Section 3 - DEVELOPMENT GUIDE](AIWC-Development-Guide)
 - [Participant Program Development Guide for C++](AIWC-Development-Guide-Cpp-P1)
    - [Communication Module](AIWC-Development-Guide-Cpp-P1#1-communication-module)
