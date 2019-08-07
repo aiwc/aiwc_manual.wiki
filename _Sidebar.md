@@ -8,6 +8,6 @@
 
 **[AI World Cup - Section 3 DEVELOPMENT GUIDE](AIWC-Development-Guide)**
 
-**[AI World Cup - Player Program Development Guide for C++](AIWC-Development-Guide-Cpp-P1)**
+**[AI World Cup - Participant Program Development Guide for C++](AIWC-Development-Guide-Cpp-P1)**
 
-**[AI World Cup - Player Program Development Guide for Python](AIWC-Development-Guide-Python-P1)**
+**[AI World Cup - Participant Program Development Guide for Python](AIWC-Development-Guide-Python-P1)**
