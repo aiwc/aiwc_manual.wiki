@@ -21,9 +21,9 @@ The virtual method ‘update()’ is called whenever the simulation program send
 
 **AI Soccer**: The method to send the robot control signal will be explained later in [4) Robot Control Signal](AIWC-Development-Guide-Cpp-P3#4-robot-control-signal). The skeleton program simply makes all robots move forward at the maximum velocity available. For more complex controls, you can check [player_rulebased-A.cpp](https://github.com/aiwc/examples/blob/master/player_rulebased-A_cpp/player_rulebased-A.cpp) or [player_rulebased-B.cpp](https://github.com/aiwc/examples/blob/master/player_rulebased-A_cpp/player_rulebased-B.cpp) examples to see how the robots can be controlled.
 
-**AI Commentator**: The method to send the comments will be explained later in [5) Commentate](AIWC-Development-Guide-Cpp-P3#5-comment-signal). The skeleton program makes comments on simple situations such as game begin/end and goals.
+**AI Commentator**: The method to send the comments will be explained later in [5) Commentate](AIWC-Development-Guide-Cpp-P3#5-commentate). The skeleton program makes comments on simple situations such as game begin/end and goals.
 
-**AI Reporter**: The method to send the report will be explained later in [6) Report](AIWC-Development-Guide-Cpp-P3#6-report-signal). The skeleton program makes a simple report summarizing the scores at the end.
+**AI Reporter**: The method to send the report will be explained later in [6) Report](AIWC-Development-Guide-Cpp-P3#6-report). The skeleton program makes a simple report summarizing the scores at the end.
 
 Since the control period is set to 50 ms in AI World Cup, the simulation program will send a new data in each 50 ms as well and thus **this method is called in every 50 ms**. However, **if your ‘update()’ method consumes more than 50 ms, the successive calls of this method will be delayed**. As a result, the frame data facing in each ‘update()’ call will not be the most recent frame that your program may end up providing delayed control signals to the simulator. **To avoid this, you should implement a frame-skipping technique such as the one provided in [general_frame-skip.cpp](https://github.com/wcgaimasters/examples/blob/master/general_frame-skip_cpp/general_frame-skip.cpp) in case when your program consumes more than 50 ms in handling each frame.**
  
