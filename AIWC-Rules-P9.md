@@ -82,7 +82,7 @@ Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls
 
 ### 13) Goalkeeper Relocation
 
-If a goalkeeper leaves the own team's [penalty area](AIWC-Rules-P1) for more than 3 seconds, the goalkeeper is relocated back to the default position which is the same as the goalkeeper return position in a [robot send out](AIWC-Rules-P9#11-robot-send-out) situation.
+If a goalkeeper leaves its own team's [penalty area](AIWC-Rules-P1) for more than 3 seconds, the goalkeeper is relocated back to the default position which is the same as the goalkeeper return position in a [robot send out](AIWC-Rules-P9#12-robot-send-out) situation.
 
 
 ***
