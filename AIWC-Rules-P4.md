@@ -28,8 +28,8 @@ These rules are to prevent the defending team from totally blocking the goal or 
   </tr>
   <tr>
     <td></td>
-    <td align="center" colspan="2"><b>Team A<br>Ball Owner</b></td>
-    <td align="center" colspan="2"><b>Team B<br>Not Ball Owner</b></td>
+    <td align="center" colspan="2"><b>Team A</b></td>
+    <td align="center" colspan="2"><b>Team B</b></td>
   </tr>
   <tr>
     <td align="center"><b>GK</b></td>
