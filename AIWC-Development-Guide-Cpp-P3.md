@@ -81,4 +81,4 @@ Once the wheel velocities are requested, the simulator program keeps the same wh
 ***
 **END OF DOCUMENT**
 
-[Return to AI World Cup main page](AIWC-Main)
+[Return to AI World Cup wiki main page](https://github.com/aiwc/test_world/wiki)
