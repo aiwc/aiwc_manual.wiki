@@ -1,6 +1,6 @@
-**[AI World Cup Wiki Main Page](https://github.com/aiwc/test_world/wiki)
+**[AI World Cup Wiki Main Page](https://github.com/aiwc/test_world/wiki)**
 
-**[Main Page](AIWC-Main)**
+**[AI World Cup Manual Main Page](AIWC-Main)**
 
 **[Table of Contents](AIWC-Table-of-Contents)**
 
