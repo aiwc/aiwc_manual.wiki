@@ -1,3 +1,3 @@
 Welcome to aiwc_manual
 
-AI World Cup manual starts from [here](AIWC-MAIN)
+The manual for AI World Cup starts from [here](AIWC-Main)
