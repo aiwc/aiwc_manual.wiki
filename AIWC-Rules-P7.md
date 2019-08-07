@@ -4,7 +4,7 @@
 ## Section 2 - RULES
 ### 9) Penalty Kick
 
-A penalty kick can happen after either [a deadlock in penalty area](AIWC-Rules-P3#4-deadlock) or [penalty area fouls](AIWC-Rules-P4#5-penalty-area-fouls). In the penalty kick, one team gets the ball ownership and initiates the game by the owner team’s F2 robot kicking the ball. Within a penalty kick, **no robots except the ball owner team’s F2 robot can move** until one of following happens:
+A penalty kick can happen after either [a deadlock in penalty area](AIWC-Rules-P3#4-deadlock) or [penalty area fouls](AIWC-Rules-P4#5-fouls). In the penalty kick, one team gets the ball ownership and initiates the game by the owner team’s F2 robot kicking the ball. Within a penalty kick, **no robots except the ball owner team’s F2 robot can move** until one of following happens:
 
 ① The ball owner team’s F2 robot kicks the ball.
 
