@@ -90,4 +90,4 @@ An AI Reporter program can submit a report using method 'report()'. At the end o
 ***
 **END OF DOCUMENT**
 
-[Return to AI World Cup wiki main page](https://github.com/aiwc/test_world/wiki)
+[Return to AI World Cup Wiki Main Page](https://github.com/aiwc/test_world/wiki)
