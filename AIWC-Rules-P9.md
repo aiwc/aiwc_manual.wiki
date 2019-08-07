@@ -38,8 +38,8 @@ Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls
   </tr>
   <tr>
     <td></td>
-    <td align="center" colspan="2"><b>Team A<br>Ball Owner</b></td>
-    <td align="center" colspan="2"><b>Team B<br>Not Ball Owner</b></td>
+    <td align="center" colspan="2"><b>Team A</td>
+    <td align="center" colspan="2"><b>Team B</td>
   </tr>
   <tr>
     <td align="center"><b>GK</b></td>
