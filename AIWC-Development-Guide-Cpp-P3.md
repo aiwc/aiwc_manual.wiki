@@ -78,6 +78,15 @@ Once the wheel velocities are requested, the simulator program keeps the same wh
 
 ③ The robot is [sent out](AIWC-Rules-P9#12-robot-send-out) from the field. In this case, that robot’s wheel velocities are set to zero. The wheel velocities can be updated again when the robot returns to the field.
 
+### 5) Commentate
+
+An AI Commentator program can send a comment using method 'commentate()'. The supervisor program will display recent 3 comments received from the AI Commentator program with timestamps attached. As the input, **the method takes a string.** For actual usage, please refer to [commentator_skeleton.cpp](https://github.com/aiwc/examples/blob/master/commentator_skeleton_cpp/commentator_skeleton.cpp).
+
+### 6) Report
+
+An AI Reporter program can submit a report using method 'report()'. At the end of the game, the supervisor will save the most recent report received from the AI Reporter in a text file. As the input, **the method takes a vector of strings.** For actual usage, please refer to [reporter_skeleton.cpp](https://github.com/aiwc/examples/blob/master/reporter_skeleton_cpp/reporter_skeleton.cpp). Since only the most recent report is taken into account, the AI Reporter only needs to submit a report once when the game is finished even though you may submit as many as reports by using 'report()' method multiple times.
+
+
 ***
 **END OF DOCUMENT**
 
