@@ -10,7 +10,7 @@
 - [Game Duration](AIWC-Rules-P2#2-game-duration)
 - [Goal](AIWC-Rules-P2#3-goal)
 - [Deadlock](AIWC-Rules-P3#4-deadlock)
-- [Penalty Area Fouls](AIWC-Rules-P4#5-penalty-area-fouls)
+- [Fouls](AIWC-Rules-P4#5-fouls)
 - [Ball Out](AIWC-Rules-P4#6-ball-out)
 - [Kick-off](AIWC-Rules-P5#7-kick-off)
 - [Corner Kick](AIWC-Rules-P6#8-corner-kick)
