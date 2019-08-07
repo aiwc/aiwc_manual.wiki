@@ -80,11 +80,11 @@ Once the wheel velocities are requested, the simulator program keeps the same wh
 
 ### 5) Commentate
 
-An AI Commentator program can send a comment using method 'set_comment()'. The supervisor program will display recent 3 comments received from the AI Commentator program with timestamps attached. As the input, **the method takes a string.** For actual usage, please refer to [commentator_skeleton_py](https://github.com/aiwc/examples/blob/master/commentator_skeleton_py/commentator_skeleton.py).
+An AI Commentator program can send a comment using method 'set_comment()'. The supervisor program will display recent 3 comments received from the AI Commentator program with timestamps attached. As the input, **the method takes a string.** For actual usage, please refer to [commentator_skeleton.py](https://github.com/aiwc/examples/blob/master/commentator_skeleton_py/commentator_skeleton.py).
 
 ### 6) Report
 
-An AI Reporter program can submit a report using method 'set_report()'. At the end of the game, the supervisor will save the most recent report received from the AI Reporter in a text file. As the input, **the method takes an array of strings.** For actual usage, please refer to [reporter_skeleton_py](https://github.com/aiwc/examples/blob/master/reporter_skeleton_py/reporter_skeleton.py). Since only the most recent report is taken into account, the AI Reporter only needs to submit a report once when the game is finished even though you may submit as many as reports by using 'set_report()' method multiple times.
+An AI Reporter program can submit a report using method 'set_report()'. At the end of the game, the supervisor will save the most recent report received from the AI Reporter in a text file. As the input, **the method takes an array of strings.** For actual usage, please refer to [reporter_skeleton.py](https://github.com/aiwc/examples/blob/master/reporter_skeleton_py/reporter_skeleton.py). Since only the most recent report is taken into account, the AI Reporter only needs to submit a report once when the game is finished even though you may submit as many as reports by using 'set_report()' method multiple times.
 
 ***
 **END OF DOCUMENT**
