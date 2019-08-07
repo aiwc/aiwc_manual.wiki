@@ -293,7 +293,7 @@ In AI World Cup, the images sent to the players are not the raw images but a mod
 
 <p align="center"><img src="https://github.com/aiwc/aiwc_manual/blob/master/images/robot_view.png" width="800"></img><br><b>AI World Cup with Player Views Shown</b></p>
 
-In the figure above, the modified images sent to the player programs are shown with a game frame (a full-game sample can be seen [here](https://youtu.be/wYn5Bgq-6go)). **The green field is replaced with a black field, the soccer ball is replaced with an orange ball, and the robot role markers are replaced with special markers.** The image on upper-left corner is sent to Team A and the image on upper-right corner is sent to Team B. Note that Team B’s image is rotated by π and the team colors are swapped.
+In the figure above, the modified images sent to the player programs are shown with a game frame. **The green field is replaced with a black field, the soccer ball is replaced with an orange ball, and the robot role markers are replaced with special markers.** The image on upper-left corner is sent to Team A and the image on upper-right corner is sent to Team B. Note that Team B’s image is rotated by π and the team colors are swapped.
 
 <table>
   <tr>
@@ -351,7 +351,7 @@ From the ∏–shaped team marker, you can determine whether the robot is your r
 
 From the green-colored role marker, you can identify which robot it is. 9-bit Hamming code schema was used to generate the five distinguishable patterns. For example, the binary Hamming code for F2 robot is ‘110110101’. The square role marker is sliced into 9 small squares. From the highest bit to the lowest bit, the bits are assigned to the small squares located on upper row’s left to right, middle row’s left to right, and lower row’s left to right. Each small square is colored green if the corresponding bit is 1 and colored black if the corresponding bit is 0.
 
-**In AI World Cup, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch_py](https://github.com/aiwc/examples/blob/master/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
+**In AI World Cup, image frames are sent in fragments in order to save the communication bandwidth. To use images, please check ‘update()’ implementation in [general_image-fetch.py](https://github.com/aiwc/examples/blob/master/general_image-fetch_py/general_image-fetch.py) example to adopt the recombination method.**
 
 ***
 [Next Page - Section 3 - Development Guide (Python) (3/3)](AIWC-Development-Guide-Python-P3)
