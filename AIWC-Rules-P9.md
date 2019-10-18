@@ -30,7 +30,7 @@ Sometimes, a robot can fall down and cannot stand up by itself. If a robot falls
 
 **After 5 seconds have passed, the robot will be moved back to the soccer field to the designated position and orientation.** In case another robot or the ball is blocking the return position, the robot will stay out of the field until the position becomes available.
 
-**Also, [the goal area foul by defense](AIWC-Rules-P4#5-fouls) can send the goalkeeper robot out as a penalty.**
+**Also, [the goal area foul by offense](AIWC-Rules-P4#5-fouls) can send the goalkeeper robot out as a penalty.**
 
 <p align="center"><img src="https://github.com/aiwc/aiwc_manual/blob/master/images/default.png" width="800"></img><br><b>Robot Return Positions and Orientations</b></p>
 
